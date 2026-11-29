@@ -1,0 +1,17 @@
+# Create with:  conda env create -f environment.yml   (or: conda env create -p <prefix> -f environment.yml)
+name: dr-detection
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.5.1
+      - torchvision==0.20.1
+      - numpy==1.26.4
+      - pandas==2.2.3
+      - scikit-learn==1.5.2
+      - matplotlib==3.9.2
+      - pyyaml==6.0.2
+      - pytest==8.3.3
+      - tqdm==4.66.5

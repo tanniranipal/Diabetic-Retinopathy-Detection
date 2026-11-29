@@ -1,0 +1,22 @@
+model: resnet50
+pretrained: true
+img_size: 224
+batch_size: 32
+max_epochs: 30
+patience: 5
+lr: 1.0e-4
+weight_decay: 1.0e-4
+optimizer: adamw
+loss: bce_pos_weight      # pos_weight = n_neg/n_pos computed on train split only
+amp: true
+num_workers: 4
+augment:
+  hflip: 0.5
+  rotation_deg: 15
+  brightness: 0.1
+  contrast: 0.1
+threshold_rule: youden_val   # chosen on validation only, frozen before test
+bootstrap:
+  n_replicates: 1000
+  seed: 2026
+  unit: patient

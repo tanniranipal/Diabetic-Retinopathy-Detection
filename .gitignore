@@ -1,0 +1,30 @@
+# data (never commit)
+data/
+*.zip
+*.npz
+*.npy
+# models
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+# generated outputs and local material (not part of the code repository)
+results/
+logs/
+report/
+docs/
+scripts/
+GIT_COMMIT
+# secrets
+.env
+*.key
+*.pem
+# envs / caches
+.cache/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+~$*
